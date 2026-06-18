@@ -211,15 +211,11 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .hero-headline h1 {
   font-size: 43px;
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.02;
-  color: var(--navy);
+  color: #fff;
   max-width: 17ch;
-  filter:
-    drop-shadow(0 0 5px #fff)
-    drop-shadow(0 0 14px #fff)
-    drop-shadow(0 0 32px rgba(255,255,255,.95))
-    drop-shadow(0 0 64px rgba(255,255,255,.82));
+  text-shadow: 0 0 1px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.18);
 }
 .hero-keys {
   position: absolute;
@@ -252,6 +248,7 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .form-card {
   background: #fff;
+  border: 2px solid #eef1f3;
   border-radius: var(--radius-lg);
   box-shadow: var(--card-shadow);
   padding: 34px 32px 30px;
@@ -275,7 +272,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .field {
   display: flex; align-items: center; gap: 12px;
   background: #fff;
-  border: 1.5px solid #e3e7ea;
+  border: 2px solid #e3e7ea;
   border-radius: 14px;
   padding: 0 16px;
   height: 58px;
@@ -401,7 +398,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .advantages .eyebrow { color: #5fcf8e; }
 .adv-left h2 {
   font-size: 37px;
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1.02;
   color: #fff;
   max-width: 15.2ch;
@@ -591,15 +588,11 @@ h1, h2, h3, h4, p { margin: 0; }
   border-radius: 20px;
   padding: 20px 30px;
   display: grid;
-  grid-template-columns:
-    max-content
-    minmax(150px, 1.05fr)
-    minmax(130px, .9fr)
-    minmax(170px, 1.15fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: center;
   min-height: 82px;
   box-shadow: 0 20px 42px -24px rgba(0,0,0,.42);
-  column-gap: 34px;
+  column-gap: 28px;
   width: 100%;
   margin-left: 0;
 }
@@ -608,7 +601,7 @@ h1, h2, h3, h4, p { margin: 0; }
   grid-template-columns: 38px minmax(0, 1fr);
   align-items: center;
   gap: 10px;
-  padding: 0 6px;
+  padding: 0 10px;
   position: relative;
   color: var(--navy);
   min-width: 0;
@@ -923,11 +916,7 @@ h1, h2, h3, h4, p { margin: 0; }
   .hero-headline h1 {
     font-size: 30px;
     margin: 0 auto;
-    filter:
-      drop-shadow(0 0 7px #fff)
-      drop-shadow(0 0 18px #fff)
-      drop-shadow(0 0 42px rgba(255,255,255,1))
-      drop-shadow(0 0 82px rgba(255,255,255,.88));
+    color: #000000;
   }
   .hero-keys { display: none; }
   .hero-lead {
@@ -1018,7 +1007,7 @@ h1, h2, h3, h4, p { margin: 0; }
     justify-content: center;
   }
   .auth-item > span:last-child {
-    text-align: left;
+    text-align: center;
   }
   .footer-top { grid-template-columns: 1fr; }
   .site-footer,
